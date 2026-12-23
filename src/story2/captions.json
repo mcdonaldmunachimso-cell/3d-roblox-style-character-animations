@@ -1,0 +1,499 @@
+[
+ {
+  "start": 0.254,
+  "end": 1.686,
+  "text": "the next morning...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 1.952,
+  "end": 2.827,
+  "text": "everyone acted",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 2.827,
+  "end": 3.151,
+  "text": "like",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 3.151,
+  "end": 4.664,
+  "text": "NOTHING happened.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 4.955,
+  "end": 5.836,
+  "text": "good morning,",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 5.836,
+  "end": 6.856,
+  "text": "everyone!",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 8.052,
+  "end": 8.634,
+  "text": "don't look at",
+  "red": false,
+  "who": "npc_pink"
+ },
+ {
+  "start": 8.634,
+  "end": 9.252,
+  "text": "him.",
+  "red": false,
+  "who": "npc_pink"
+ },
+ {
+  "start": 9.354,
+  "end": 9.892,
+  "text": "nobody would",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 9.892,
+  "end": 10.651,
+  "text": "LOOK at him.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 10.651,
+  "end": 11.633,
+  "text": "and his angel...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 11.633,
+  "end": 11.87,
+  "text": "was",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 11.87,
+  "end": 12.653,
+  "text": "TINY again.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 12.653,
+  "end": 13.192,
+  "text": "it's okay,",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 13.192,
+  "end": 14.418,
+  "text": "little buddy.",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 14.451,
+  "end": 14.915,
+  "text": "at noon...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 14.915,
+  "end": 15.277,
+  "text": "a",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 15.277,
+  "end": 16.166,
+  "text": "STRANGER came",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 16.166,
+  "end": 17.135,
+  "text": "to town.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 18.187,
+  "end": 18.834,
+  "text": "he had no",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 18.834,
+  "end": 19.555,
+  "text": "angel.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 19.555,
+  "end": 20.038,
+  "text": "w-what is",
+  "red": false,
+  "who": "npc_green"
+ },
+ {
+  "start": 20.038,
+  "end": 20.652,
+  "text": "THAT?!",
+  "red": true,
+  "who": "npc_green"
+ },
+ {
+  "start": 20.652,
+  "end": 21.114,
+  "text": "only a",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 21.114,
+  "end": 22.05,
+  "text": "SHADOW.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 22.05,
+  "end": 22.664,
+  "text": "and it was",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 22.664,
+  "end": 23.266,
+  "text": "HUNGRY.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 23.266,
+  "end": 23.542,
+  "text": "hey!",
+  "red": false,
+  "who": "npc_red"
+ },
+ {
+  "start": 23.542,
+  "end": 23.961,
+  "text": "that's",
+  "red": false,
+  "who": "npc_red"
+ },
+ {
+  "start": 23.961,
+  "end": 24.804,
+  "text": "MY angel!",
+  "red": true,
+  "who": "npc_red"
+ },
+ {
+  "start": 24.804,
+  "end": 25.952,
+  "text": "one by one...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 25.952,
+  "end": 26.143,
+  "text": "no...",
+  "red": false,
+  "who": "npc_pink"
+ },
+ {
+  "start": 26.143,
+  "end": 26.875,
+  "text": "please...",
+  "red": false,
+  "who": "npc_pink"
+ },
+ {
+  "start": 26.875,
+  "end": 28.352,
+  "text": "not my angel!",
+  "red": false,
+  "who": "npc_pink"
+ },
+ {
+  "start": 28.352,
+  "end": 28.933,
+  "text": "by sunset...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 28.933,
+  "end": 30.029,
+  "text": "every angel",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 30.029,
+  "end": 30.26,
+  "text": "was",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 30.26,
+  "end": 30.953,
+  "text": "GONE.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 30.953,
+  "end": 31.45,
+  "text": "why would it",
+  "red": false,
+  "who": "npc_pink"
+ },
+ {
+  "start": 31.45,
+  "end": 32.36,
+  "text": "take them?",
+  "red": false,
+  "who": "npc_pink"
+ },
+ {
+  "start": 32.556,
+  "end": 33.301,
+  "text": "i miss my",
+  "red": false,
+  "who": "npc_yellow"
+ },
+ {
+  "start": 33.301,
+  "end": 34.2,
+  "text": "angel...",
+  "red": false,
+  "who": "npc_yellow"
+ },
+ {
+  "start": 34.653,
+  "end": 35.83,
+  "text": "except...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 36.253,
+  "end": 37.154,
+  "text": "ONE.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 37.454,
+  "end": 38.115,
+  "text": "stay behind",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 38.115,
+  "end": 38.272,
+  "text": "me,",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 38.272,
+  "end": 39.45,
+  "text": "little buddy.",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 40.253,
+  "end": 40.792,
+  "text": "that night...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 40.792,
+  "end": 41.606,
+  "text": "it came for",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 41.606,
+  "end": 42.052,
+  "text": "HIM.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 42.052,
+  "end": 42.705,
+  "text": "run!",
+  "red": false,
+  "who": "npc_yellow"
+ },
+ {
+  "start": 42.705,
+  "end": 44.059,
+  "text": "BIG mistake.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 44.604,
+  "end": 45.838,
+  "text": "4 wings.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 45.858,
+  "end": 47.065,
+  "text": "half angel.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 47.065,
+  "end": 47.431,
+  "text": "half",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 47.431,
+  "end": 48.314,
+  "text": "DEMON.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 49.252,
+  "end": 50.204,
+  "text": "and every stolen",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 50.204,
+  "end": 50.519,
+  "text": "angel...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 50.519,
+  "end": 51.056,
+  "text": "came",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 51.056,
+  "end": 51.653,
+  "text": "HOME.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 51.653,
+  "end": 52.955,
+  "text": "my angel's back!",
+  "red": false,
+  "who": "npc_red"
+ },
+ {
+  "start": 52.955,
+  "end": 53.78,
+  "text": "even one nobody",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 53.78,
+  "end": 54.873,
+  "text": "expected.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 54.873,
+  "end": 55.955,
+  "text": "...thank you.",
+  "red": false,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 55.955,
+  "end": 56.862,
+  "text": "the stranger's",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 56.862,
+  "end": 57.453,
+  "text": "angel...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 57.453,
+  "end": 57.864,
+  "text": "was the",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 57.864,
+  "end": 58.373,
+  "text": "FIRST one",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 58.373,
+  "end": 59.189,
+  "text": "taken.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 59.852,
+  "end": 60.211,
+  "text": "part",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 60.211,
+  "end": 62.01,
+  "text": "3?",
+  "red": true,
+  "who": "narrator"
+ }
+]

@@ -1,0 +1,422 @@
+[
+ {
+  "start": 0.354,
+  "end": 1.14,
+  "text": "this is the",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 1.14,
+  "end": 1.812,
+  "text": "story of one",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 1.812,
+  "end": 2.524,
+  "text": "man...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 2.968,
+  "end": 3.543,
+  "text": "...who fought",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 3.543,
+  "end": 3.641,
+  "text": "a",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 3.641,
+  "end": 4.046,
+  "text": "WAR.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 4.046,
+  "end": 4.243,
+  "text": "and",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 4.243,
+  "end": 4.94,
+  "text": "WON.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 5.908,
+  "end": 6.489,
+  "text": "he was not",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 6.489,
+  "end": 7.465,
+  "text": "a soldier.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 7.465,
+  "end": 8.136,
+  "text": "just a kind",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 8.136,
+  "end": 8.325,
+  "text": "man,",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 8.325,
+  "end": 9.153,
+  "text": "in a small,",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 9.153,
+  "end": 10.243,
+  "text": "happy town.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 10.354,
+  "end": 11.77,
+  "text": "then one night...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 12.155,
+  "end": 12.366,
+  "text": "...an",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 12.366,
+  "end": 13.531,
+  "text": "ARMY came.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 15.153,
+  "end": 15.953,
+  "text": "RUN!",
+  "red": true,
+  "who": "npc_pink"
+ },
+ {
+  "start": 15.953,
+  "end": 16.833,
+  "text": "they're coming!",
+  "red": false,
+  "who": "npc_green"
+ },
+ {
+  "start": 16.833,
+  "end": 17.568,
+  "text": "run!",
+  "red": false,
+  "who": "npc_green"
+ },
+ {
+  "start": 17.568,
+  "end": 17.856,
+  "text": "hide!",
+  "red": false,
+  "who": "npc_red"
+ },
+ {
+  "start": 17.856,
+  "end": 19.129,
+  "text": "everybody hide!",
+  "red": false,
+  "who": "npc_red"
+ },
+ {
+  "start": 19.351,
+  "end": 20.738,
+  "text": "everyone ran...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 20.851,
+  "end": 21.414,
+  "text": "...except",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 21.414,
+  "end": 22.254,
+  "text": "ONE man.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 22.254,
+  "end": 23.196,
+  "text": "this is my",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 23.196,
+  "end": 23.769,
+  "text": "HOME.",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 23.769,
+  "end": 24.206,
+  "text": "i will",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 24.206,
+  "end": 24.954,
+  "text": "NOT run.",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 24.954,
+  "end": 25.332,
+  "text": "one man?",
+  "red": false,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 25.332,
+  "end": 25.796,
+  "text": "against",
+  "red": false,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 25.796,
+  "end": 27.017,
+  "text": "ALL of us?",
+  "red": true,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 27.855,
+  "end": 28.947,
+  "text": "CHARGE!",
+  "red": true,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 29.704,
+  "end": 30.183,
+  "text": "he was not",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 30.183,
+  "end": 30.37,
+  "text": "the",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 30.37,
+  "end": 31.298,
+  "text": "BIGGEST.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 31.594,
+  "end": 32.09,
+  "text": "he was not",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 32.09,
+  "end": 32.278,
+  "text": "the",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 32.278,
+  "end": 33.309,
+  "text": "STRONGEST.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 33.353,
+  "end": 33.709,
+  "text": "but he",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 33.709,
+  "end": 34.565,
+  "text": "NEVER...",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 34.852,
+  "end": 35.24,
+  "text": "...gave",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 35.24,
+  "end": 36.016,
+  "text": "UP.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 36.352,
+  "end": 37.579,
+  "text": "by morning...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 37.754,
+  "end": 38.26,
+  "text": "...the army",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 38.26,
+  "end": 38.534,
+  "text": "was",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 38.534,
+  "end": 39.277,
+  "text": "GONE.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 40.855,
+  "end": 41.952,
+  "text": "you did it!",
+  "red": false,
+  "who": "npc_green"
+ },
+ {
+  "start": 41.952,
+  "end": 43.113,
+  "text": "you saved us!",
+  "red": false,
+  "who": "npc_pink"
+ },
+ {
+  "start": 43.355,
+  "end": 43.754,
+  "text": "we're",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 43.754,
+  "end": 44.652,
+  "text": "SAFE now.",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 44.652,
+  "end": 45.437,
+  "text": "life will send",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 45.437,
+  "end": 45.623,
+  "text": "you",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 45.623,
+  "end": 46.477,
+  "text": "BATTLES.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 46.553,
+  "end": 47.135,
+  "text": "you don't have",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 47.135,
+  "end": 47.533,
+  "text": "to be the",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 47.533,
+  "end": 48.449,
+  "text": "biggest...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 48.457,
+  "end": 48.888,
+  "text": "...you just",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 48.888,
+  "end": 49.402,
+  "text": "have to",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 49.402,
+  "end": 50.51,
+  "text": "STAND.",
+  "red": true,
+  "who": "narrator"
+ }
+]

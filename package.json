@@ -1,0 +1,27 @@
+{
+  "name": "roblox-anim",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "model": ".venv/bin/python blender/build_character.py",
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "shots": "node tools/screenshot.mjs",
+    "textures": ".venv/bin/python blender/textures.py",
+    "scene": ".venv/bin/python blender/build_scene.py",
+    "assets": "npm run textures && npm run model && npm run angel && npm run scene",
+    "render": "vite build && node tools/render_video.mjs",
+    "stills": "vite build && node tools/render_video.mjs --out renders/check/x.mp4 --stills",
+    "angel": ".venv/bin/python blender/build_angel.py"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "three": "^0.187.0",
+    "vite": "^8.4.4"
+  },
+  "type": "module"
+}

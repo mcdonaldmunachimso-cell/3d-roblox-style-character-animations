@@ -1,0 +1,345 @@
+[
+ {
+  "start": 0.354,
+  "end": 1.27,
+  "text": "this was supposed",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 1.27,
+  "end": 1.554,
+  "text": "to be a",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 1.554,
+  "end": 2.735,
+  "text": "NORMAL flight.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 4.656,
+  "end": 4.958,
+  "text": "peanuts?",
+  "red": false,
+  "who": "npc_pink"
+ },
+ {
+  "start": 4.958,
+  "end": 5.988,
+  "text": "pretzels?",
+  "red": false,
+  "who": "npc_pink"
+ },
+ {
+  "start": 5.988,
+  "end": 6.886,
+  "text": "...peanuts?",
+  "red": false,
+  "who": "npc_pink"
+ },
+ {
+  "start": 7.252,
+  "end": 7.845,
+  "text": "then my little",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 7.845,
+  "end": 8.372,
+  "text": "brother saw",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 8.372,
+  "end": 9.572,
+  "text": "the cockpit...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 9.653,
+  "end": 10.075,
+  "text": "ooooh...",
+  "red": false,
+  "who": "npc_green"
+ },
+ {
+  "start": 10.075,
+  "end": 11.253,
+  "text": "BUTTONS!",
+  "red": true,
+  "who": "npc_green"
+ },
+ {
+  "start": 11.554,
+  "end": 11.734,
+  "text": "kid,",
+  "red": false,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 11.734,
+  "end": 12.388,
+  "text": "whatever you",
+  "red": false,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 12.388,
+  "end": 12.559,
+  "text": "do...",
+  "red": false,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 12.559,
+  "end": 13.4,
+  "text": "don't press",
+  "red": false,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 13.4,
+  "end": 13.675,
+  "text": "the",
+  "red": false,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 13.675,
+  "end": 14.554,
+  "text": "RED one.",
+  "red": true,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 14.554,
+  "end": 15.656,
+  "text": "this one?",
+  "red": false,
+  "who": "npc_green"
+ },
+ {
+  "start": 15.656,
+  "end": 16.858,
+  "text": "nooooo!",
+  "red": false,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 16.858,
+  "end": 17.575,
+  "text": "the plane did",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 17.575,
+  "end": 17.701,
+  "text": "a",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 17.701,
+  "end": 18.724,
+  "text": "BARREL roll!",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 20.054,
+  "end": 20.197,
+  "text": "my",
+  "red": false,
+  "who": "npc_red"
+ },
+ {
+  "start": 20.197,
+  "end": 21.284,
+  "text": "SANDWICH!",
+  "red": true,
+  "who": "npc_red"
+ },
+ {
+  "start": 21.856,
+  "end": 22.317,
+  "text": "wheee!",
+  "red": false,
+  "who": "npc_white"
+ },
+ {
+  "start": 22.317,
+  "end": 23.754,
+  "text": "best day since",
+  "red": false,
+  "who": "npc_white"
+ },
+ {
+  "start": 23.754,
+  "end": 24.553,
+  "text": "1962!",
+  "red": false,
+  "who": "npc_white"
+ },
+ {
+  "start": 24.553,
+  "end": 25.586,
+  "text": "...peanuts?",
+  "red": false,
+  "who": "npc_pink"
+ },
+ {
+  "start": 26.156,
+  "end": 26.777,
+  "text": "which button",
+  "red": false,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 26.777,
+  "end": 27.953,
+  "text": "did you press?!",
+  "red": false,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 27.953,
+  "end": 29.016,
+  "text": "...yes.",
+  "red": false,
+  "who": "npc_green"
+ },
+ {
+  "start": 29.016,
+  "end": 29.76,
+  "text": "that was so",
+  "red": false,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 29.76,
+  "end": 30.256,
+  "text": "DUMB!",
+  "red": true,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 30.256,
+  "end": 30.456,
+  "text": "leo!",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 30.456,
+  "end": 31.071,
+  "text": "pull the",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 31.071,
+  "end": 32.268,
+  "text": "YELLOW lever!",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 33.054,
+  "end": 33.745,
+  "text": "and just like",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 33.745,
+  "end": 34.235,
+  "text": "that...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 34.235,
+  "end": 35.285,
+  "text": "we were fine.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 35.953,
+  "end": 37.112,
+  "text": "...mostly.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 37.953,
+  "end": 38.183,
+  "text": "kid...",
+  "red": false,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 38.183,
+  "end": 38.527,
+  "text": "you're",
+  "red": false,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 38.527,
+  "end": 39.468,
+  "text": "HIRED.",
+  "red": true,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 40.282,
+  "end": 40.92,
+  "text": "can we do",
+  "red": false,
+  "who": "npc_white"
+ },
+ {
+  "start": 40.92,
+  "end": 41.102,
+  "text": "it",
+  "red": false,
+  "who": "npc_white"
+ },
+ {
+  "start": 41.102,
+  "end": 42.061,
+  "text": "AGAIN?!",
+  "red": true,
+  "who": "npc_white"
+ },
+ {
+  "start": 42.19,
+  "end": 43.152,
+  "text": "no!",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 43.745,
+  "end": 44.317,
+  "text": "follow for",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 44.317,
+  "end": 46.51,
+  "text": "MORE!",
+  "red": true,
+  "who": "narrator"
+ }
+]

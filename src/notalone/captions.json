@@ -1,0 +1,359 @@
+[
+ {
+  "start": 0.352,
+  "end": 1.652,
+  "text": "this is leo.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 1.652,
+  "end": 2.315,
+  "text": "nobody wanted",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 2.315,
+  "end": 2.834,
+  "text": "to be his",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 2.834,
+  "end": 3.716,
+  "text": "FRIEND.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 3.958,
+  "end": 4.291,
+  "text": "look,",
+  "red": false,
+  "who": "npc_green"
+ },
+ {
+  "start": 4.291,
+  "end": 4.511,
+  "text": "it's",
+  "red": false,
+  "who": "npc_green"
+ },
+ {
+  "start": 4.511,
+  "end": 5.217,
+  "text": "LEO!",
+  "red": true,
+  "who": "npc_green"
+ },
+ {
+  "start": 5.252,
+  "end": 5.952,
+  "text": "nobody wants",
+  "red": false,
+  "who": "npc_yellow"
+ },
+ {
+  "start": 5.952,
+  "end": 6.612,
+  "text": "to be your",
+  "red": false,
+  "who": "npc_yellow"
+ },
+ {
+  "start": 6.612,
+  "end": 7.332,
+  "text": "friend!",
+  "red": false,
+  "who": "npc_yellow"
+ },
+ {
+  "start": 7.332,
+  "end": 7.794,
+  "text": "ha ha!",
+  "red": false,
+  "who": "npc_white"
+ },
+ {
+  "start": 7.794,
+  "end": 8.556,
+  "text": "LOSER!",
+  "red": true,
+  "who": "npc_white"
+ },
+ {
+  "start": 8.556,
+  "end": 9.039,
+  "text": "i have",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 9.039,
+  "end": 10.071,
+  "text": "NO friends...",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 10.071,
+  "end": 10.606,
+  "text": "why do they",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 10.606,
+  "end": 11.552,
+  "text": "laugh at me?",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 11.552,
+  "end": 12.263,
+  "text": "everyone had",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 12.263,
+  "end": 13.157,
+  "text": "SOMEONE...",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 13.353,
+  "end": 14.637,
+  "text": "except leo.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 15.451,
+  "end": 16.05,
+  "text": "every day...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 16.05,
+  "end": 16.71,
+  "text": "he sat",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 16.71,
+  "end": 17.536,
+  "text": "ALONE.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 17.753,
+  "end": 19.42,
+  "text": "i'm all alone...",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 21.255,
+  "end": 21.664,
+  "text": "you're",
+  "red": false,
+  "who": "npc_orange"
+ },
+ {
+  "start": 21.664,
+  "end": 22.604,
+  "text": "NOT alone.",
+  "red": true,
+  "who": "npc_orange"
+ },
+ {
+  "start": 22.604,
+  "end": 23.663,
+  "text": "who are you?",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 23.663,
+  "end": 24.121,
+  "text": "i'm gabe.",
+  "red": false,
+  "who": "npc_orange"
+ },
+ {
+  "start": 24.121,
+  "end": 24.445,
+  "text": "your",
+  "red": false,
+  "who": "npc_orange"
+ },
+ {
+  "start": 24.445,
+  "end": 25.496,
+  "text": "FRIEND.",
+  "red": true,
+  "who": "npc_orange"
+ },
+ {
+  "start": 25.508,
+  "end": 26.545,
+  "text": "from that day...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 26.545,
+  "end": 27.233,
+  "text": "leo was never",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 27.233,
+  "end": 28.037,
+  "text": "ALONE.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 29.455,
+  "end": 29.693,
+  "text": "leo...",
+  "red": false,
+  "who": "npc_orange"
+ },
+ {
+  "start": 29.693,
+  "end": 30.476,
+  "text": "i have to",
+  "red": false,
+  "who": "npc_orange"
+ },
+ {
+  "start": 30.476,
+  "end": 31.354,
+  "text": "GO now.",
+  "red": true,
+  "who": "npc_orange"
+ },
+ {
+  "start": 31.354,
+  "end": 31.654,
+  "text": "go?",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 31.654,
+  "end": 31.954,
+  "text": "go",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 31.954,
+  "end": 33.016,
+  "text": "WHERE?",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 33.966,
+  "end": 34.489,
+  "text": "you're...",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 34.489,
+  "end": 34.772,
+  "text": "an",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 34.772,
+  "end": 35.748,
+  "text": "ANGEL?!",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 37.158,
+  "end": 38.05,
+  "text": "and so are",
+  "red": false,
+  "who": "npc_orange"
+ },
+ {
+  "start": 38.05,
+  "end": 38.356,
+  "text": "YOU,",
+  "red": true,
+  "who": "npc_orange"
+ },
+ {
+  "start": 38.356,
+  "end": 39.173,
+  "text": "leo.",
+  "red": false,
+  "who": "npc_orange"
+ },
+ {
+  "start": 39.862,
+  "end": 40.865,
+  "text": "WHOA!",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 41.27,
+  "end": 42.128,
+  "text": "leo was never",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 42.128,
+  "end": 42.998,
+  "text": "ALONE.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 43.081,
+  "end": 43.71,
+  "text": "he was an",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 43.71,
+  "end": 44.778,
+  "text": "ANGEL too.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 45.252,
+  "end": 45.691,
+  "text": "part",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 45.691,
+  "end": 47.01,
+  "text": "2...",
+  "red": true,
+  "who": "narrator"
+ }
+]

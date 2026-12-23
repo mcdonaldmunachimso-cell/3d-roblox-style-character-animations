@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blocky character animations</title>
+<meta name="claude:search" content="A 3D viewer for a blocky, game-avatar style character modelled in Blender and animated with Three.js. Pick an animation such as idle, walk, run, jump, wave, dance or cheer, change its speed and orbit the camera around the character on a studded baseplate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#8ccfff,#101a33);--ink:light-dark(#13202e,#eef3ff);--panel:light-dark(#ffffff,#1b2647);--line:light-dark(#d5dde6,#33416a);--acc:#ff5a1f;--accInk:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.4 Fredoka,system-ui,sans-serif;overflow:hidden;display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+header{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;padding:14px max(16px,3vw) 6px}
+h1{font-size:clamp(24px,4vw,36px);line-height:1.05;margin:0;font-weight:700}
+header p{margin:0;font-size:15px;opacity:.8}
+#stage{position:relative;overflow:hidden}
+#stage canvas{display:block;width:100%;height:100%;touch-action:none}
+#status[hidden]{display:none}
+#status{position:absolute;inset:0;display:grid;place-items:center;font-size:18px}
+footer{background:var(--panel);border-top:1px solid var(--line);padding:12px max(16px,3vw) calc(12px + env(safe-area-inset-bottom,0px));display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+#clips{display:flex;flex-wrap:wrap;gap:8px;flex:1 1 420px}
+button{font:600 16px Fredoka,system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:12px;border:2px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;box-shadow:0 3px 0 var(--line)}
+button:hover{border-color:var(--acc)}
+button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--accInk);box-shadow:0 3px 0 #b83a0c}
+button:active{transform:translateY(2px);box-shadow:0 1px 0 var(--line)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.ctl{display:flex;align-items:center;gap:10px;font-size:15px}
+input[type=range]{accent-color:var(--acc);width:150px;height:44px}
+input[type=checkbox]{accent-color:var(--acc);width:22px;height:22px}
+output{width:3.2em;font-variant-numeric:tabular-nums}
+@media(prefers-reduced-motion:reduce){button:active{transform:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Blocky character animations</h1>
+  <p>Modelled in Blender, animated in Three.js. Drag to orbit, keys 1–7 switch clips.</p>
+</header>
+<main id="stage"><div id="status">Loading character…</div></main>
+<footer>
+  <div id="clips" role="group" aria-label="Animation"></div>
+  <label class="ctl" for="speed">Speed <input id="speed" type="range" min="0.25" max="2" step="0.05" value="1"><output id="speedOut">1.00×</output></label>
+  <label class="ctl" for="spin"><input id="spin" type="checkbox"> Turntable</label>
+</footer>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

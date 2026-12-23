@@ -1,0 +1,401 @@
+[
+ {
+  "start": 0.368,
+  "end": 0.856,
+  "text": "long ago,",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 0.856,
+  "end": 2.053,
+  "text": "before the world",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 2.053,
+  "end": 2.879,
+  "text": "began...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 3.453,
+  "end": 3.978,
+  "text": "...there was",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 3.978,
+  "end": 4.802,
+  "text": "HEAVEN.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 6.057,
+  "end": 6.938,
+  "text": "4 great angels",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 6.938,
+  "end": 8.021,
+  "text": "served there.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 8.021,
+  "end": 8.345,
+  "text": "i am",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 8.345,
+  "end": 9.396,
+  "text": "MICHAEL!",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 9.553,
+  "end": 9.817,
+  "text": "i am",
+  "red": false,
+  "who": "npc_pink"
+ },
+ {
+  "start": 9.817,
+  "end": 10.793,
+  "text": "GABRIEL.",
+  "red": true,
+  "who": "npc_pink"
+ },
+ {
+  "start": 11.169,
+  "end": 11.557,
+  "text": "i am",
+  "red": false,
+  "who": "npc_green"
+ },
+ {
+  "start": 11.557,
+  "end": 12.768,
+  "text": "RAPHAEL.",
+  "red": true,
+  "who": "npc_green"
+ },
+ {
+  "start": 12.768,
+  "end": 13.391,
+  "text": "...and i am",
+  "red": false,
+  "who": "npc_yellow"
+ },
+ {
+  "start": 13.391,
+  "end": 14.284,
+  "text": "URIEL!",
+  "red": true,
+  "who": "npc_yellow"
+ },
+ {
+  "start": 14.752,
+  "end": 15.479,
+  "text": "but one angel",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 15.479,
+  "end": 16.223,
+  "text": "shone brighter",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 16.223,
+  "end": 17.413,
+  "text": "than them all.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 17.579,
+  "end": 18.367,
+  "text": "his name was",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 18.367,
+  "end": 19.154,
+  "text": "LUCIFER...",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 19.154,
+  "end": 20.576,
+  "text": "...the light-bringer.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 20.655,
+  "end": 21.429,
+  "text": "but his heart",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 21.429,
+  "end": 21.706,
+  "text": "grew",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 21.706,
+  "end": 22.48,
+  "text": "PROUD.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 22.553,
+  "end": 23.098,
+  "text": "why should",
+  "red": false,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 23.098,
+  "end": 23.953,
+  "text": "I serve?",
+  "red": true,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 23.953,
+  "end": 24.566,
+  "text": "i will rise",
+  "red": false,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 24.566,
+  "end": 25.284,
+  "text": "ABOVE the",
+  "red": true,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 25.284,
+  "end": 26.051,
+  "text": "throne!",
+  "red": false,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 26.051,
+  "end": 26.8,
+  "text": "and his light...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 26.8,
+  "end": 27.348,
+  "text": "turned",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 27.348,
+  "end": 28.152,
+  "text": "DARK.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 28.152,
+  "end": 28.818,
+  "text": "a third of",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 28.818,
+  "end": 29.8,
+  "text": "the angels followed",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 29.8,
+  "end": 30.44,
+  "text": "him.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 31.564,
+  "end": 32.238,
+  "text": "then there was",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 32.238,
+  "end": 33.431,
+  "text": "WAR in heaven.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 33.503,
+  "end": 34.411,
+  "text": "who is like",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 34.411,
+  "end": 35.105,
+  "text": "GOD?!",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 38.753,
+  "end": 39.553,
+  "text": "and lucifer",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 39.553,
+  "end": 40.282,
+  "text": "FELL...",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 40.554,
+  "end": 40.833,
+  "text": "...like",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 40.833,
+  "end": 41.545,
+  "text": "LIGHTNING from",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 41.545,
+  "end": 42.356,
+  "text": "heaven.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 44.555,
+  "end": 45.034,
+  "text": "this...",
+  "red": false,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 45.034,
+  "end": 45.558,
+  "text": "is not",
+  "red": false,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 45.558,
+  "end": 46.441,
+  "text": "OVER.",
+  "red": true,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 46.756,
+  "end": 47.519,
+  "text": "pride made the",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 47.519,
+  "end": 48.456,
+  "text": "brightest angel",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 48.456,
+  "end": 49.174,
+  "text": "FALL.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 49.546,
+  "end": 50.709,
+  "text": "stay humble...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 50.976,
+  "end": 51.353,
+  "text": "...and your",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 51.353,
+  "end": 52.206,
+  "text": "light will never",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 52.206,
+  "end": 52.326,
+  "text": "go",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 52.326,
+  "end": 53.052,
+  "text": "OUT.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 53.743,
+  "end": 54.426,
+  "text": "follow for",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 54.426,
+  "end": 56.51,
+  "text": "PART 2!",
+  "red": true,
+  "who": "narrator"
+ }
+]

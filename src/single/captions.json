@@ -1,0 +1,436 @@
+[
+ {
+  "start": 0.354,
+  "end": 1.071,
+  "text": "in this town...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 1.071,
+  "end": 1.872,
+  "text": "EVERYBODY has",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 1.872,
+  "end": 3.094,
+  "text": "a girlfriend.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 3.917,
+  "end": 4.521,
+  "text": "everybody...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 4.521,
+  "end": 5.238,
+  "text": "except",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 5.238,
+  "end": 5.868,
+  "text": "ME.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 6.152,
+  "end": 6.936,
+  "text": "everybody goes",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 6.936,
+  "end": 8.17,
+  "text": "to the party...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 8.256,
+  "end": 8.823,
+  "text": "...and i stay",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 8.823,
+  "end": 9.661,
+  "text": "in the house.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 9.661,
+  "end": 10.481,
+  "text": "STUDYING.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 11.159,
+  "end": 11.335,
+  "text": "bro!",
+  "red": false,
+  "who": "npc_red"
+ },
+ {
+  "start": 11.335,
+  "end": 11.938,
+  "text": "come to the",
+  "red": false,
+  "who": "npc_red"
+ },
+ {
+  "start": 11.938,
+  "end": 12.762,
+  "text": "PARTY!",
+  "red": true,
+  "who": "npc_red"
+ },
+ {
+  "start": 13.0,
+  "end": 13.599,
+  "text": "i can't.",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 13.599,
+  "end": 13.77,
+  "text": "i'm",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 13.77,
+  "end": 14.76,
+  "text": "WORKING.",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 14.968,
+  "end": 16.101,
+  "text": "life was not",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 16.101,
+  "end": 16.933,
+  "text": "easy.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 17.152,
+  "end": 17.544,
+  "text": "even my",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 17.544,
+  "end": 18.169,
+  "text": "GRANDMA has",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 18.169,
+  "end": 19.563,
+  "text": "a boyfriend.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 19.58,
+  "end": 20.082,
+  "text": "isn't he",
+  "red": false,
+  "who": "npc_white"
+ },
+ {
+  "start": 20.082,
+  "end": 21.174,
+  "text": "HANDSOME?",
+  "red": true,
+  "who": "npc_white"
+ },
+ {
+  "start": 21.174,
+  "end": 21.854,
+  "text": "hey there,",
+  "red": false,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 21.854,
+  "end": 22.753,
+  "text": "kiddo!",
+  "red": false,
+  "who": "npc_stranger"
+ },
+ {
+  "start": 22.753,
+  "end": 22.903,
+  "text": "my",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 22.903,
+  "end": 23.595,
+  "text": "GRANDPA has",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 23.595,
+  "end": 24.792,
+  "text": "a girlfriend!",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 24.792,
+  "end": 26.084,
+  "text": "still got it!",
+  "red": false,
+  "who": "npc_orange"
+ },
+ {
+  "start": 26.084,
+  "end": 27.187,
+  "text": "hee hee!",
+  "red": false,
+  "who": "npc_yellow"
+ },
+ {
+  "start": 27.267,
+  "end": 27.724,
+  "text": "my mom?",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 27.724,
+  "end": 28.882,
+  "text": "MARRIED.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 29.159,
+  "end": 30.245,
+  "text": "hi sweetie!",
+  "red": false,
+  "who": "npc_pink"
+ },
+ {
+  "start": 30.254,
+  "end": 31.169,
+  "text": "study hard,",
+  "red": false,
+  "who": "npc_green"
+ },
+ {
+  "start": 31.169,
+  "end": 31.926,
+  "text": "son!",
+  "red": false,
+  "who": "npc_green"
+ },
+ {
+  "start": 31.956,
+  "end": 32.268,
+  "text": "i'm the",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 32.268,
+  "end": 33.011,
+  "text": "ONLY single",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 33.011,
+  "end": 33.97,
+  "text": "person in this",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 33.97,
+  "end": 34.644,
+  "text": "town.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 36.153,
+  "end": 36.72,
+  "text": "even the",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 36.72,
+  "end": 37.694,
+  "text": "BIRDS?!",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 38.356,
+  "end": 39.072,
+  "text": "even if you're",
+  "red": false,
+  "who": "msg"
+ },
+ {
+  "start": 39.072,
+  "end": 39.7,
+  "text": "single...",
+  "red": false,
+  "who": "msg"
+ },
+ {
+  "start": 39.7,
+  "end": 40.451,
+  "text": "you still have",
+  "red": false,
+  "who": "msg"
+ },
+ {
+  "start": 40.451,
+  "end": 41.129,
+  "text": "GOD.",
+  "red": true,
+  "who": "msg"
+ },
+ {
+  "start": 41.554,
+  "end": 42.328,
+  "text": "if love hasn't",
+  "red": false,
+  "who": "msg"
+ },
+ {
+  "start": 42.328,
+  "end": 43.607,
+  "text": "found you yet...",
+  "red": false,
+  "who": "msg"
+ },
+ {
+  "start": 43.855,
+  "end": 44.297,
+  "text": "...god wants",
+  "red": false,
+  "who": "msg"
+ },
+ {
+  "start": 44.297,
+  "end": 45.014,
+  "text": "you to focus",
+  "red": false,
+  "who": "msg"
+ },
+ {
+  "start": 45.014,
+  "end": 45.393,
+  "text": "on your",
+  "red": false,
+  "who": "msg"
+ },
+ {
+  "start": 45.393,
+  "end": 46.423,
+  "text": "HARD work.",
+  "red": true,
+  "who": "msg"
+ },
+ {
+  "start": 46.852,
+  "end": 47.329,
+  "text": "BELIEVE in",
+  "red": true,
+  "who": "msg"
+ },
+ {
+  "start": 47.329,
+  "end": 48.403,
+  "text": "yourself.",
+  "red": false,
+  "who": "msg"
+ },
+ {
+  "start": 48.754,
+  "end": 49.2,
+  "text": "don't worry...",
+  "red": false,
+  "who": "msg"
+ },
+ {
+  "start": 49.2,
+  "end": 50.172,
+  "text": "you will still",
+  "red": false,
+  "who": "msg"
+ },
+ {
+  "start": 50.172,
+  "end": 50.947,
+  "text": "MARRY!",
+  "red": true,
+  "who": "msg"
+ },
+ {
+  "start": 51.453,
+  "end": 51.776,
+  "text": "okay!",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 51.776,
+  "end": 52.35,
+  "text": "back to",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 52.35,
+  "end": 53.256,
+  "text": "WORK!",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 53.364,
+  "end": 54.312,
+  "text": "follow if you're",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 54.312,
+  "end": 56.01,
+  "text": "single too!",
+  "red": false,
+  "who": "narrator"
+ }
+]

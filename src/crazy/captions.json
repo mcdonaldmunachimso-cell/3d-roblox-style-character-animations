@@ -1,0 +1,408 @@
+[
+ {
+  "start": 0.356,
+  "end": 1.405,
+  "text": "welcome to our",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 1.405,
+  "end": 1.952,
+  "text": "town!",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 1.952,
+  "end": 2.914,
+  "text": "everybody here",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 2.914,
+  "end": 3.072,
+  "text": "is",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 3.072,
+  "end": 3.849,
+  "text": "CRAZY...",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 3.966,
+  "end": 4.587,
+  "text": "...except",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 4.587,
+  "end": 5.361,
+  "text": "US.",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 6.852,
+  "end": 6.998,
+  "text": "oh,",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 6.998,
+  "end": 7.591,
+  "text": "don't worry.",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 7.591,
+  "end": 8.072,
+  "text": "he's my",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 8.072,
+  "end": 8.97,
+  "text": "FRIEND.",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 8.97,
+  "end": 9.937,
+  "text": "OW!",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 10.07,
+  "end": 10.402,
+  "text": "he's...",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 10.402,
+  "end": 11.677,
+  "text": "my friend.",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 11.756,
+  "end": 11.906,
+  "text": "i'm",
+  "red": false,
+  "who": "npc_red"
+ },
+ {
+  "start": 11.906,
+  "end": 12.232,
+  "text": "LATE!",
+  "red": true,
+  "who": "npc_red"
+ },
+ {
+  "start": 12.232,
+  "end": 12.383,
+  "text": "i'm",
+  "red": false,
+  "who": "npc_red"
+ },
+ {
+  "start": 12.383,
+  "end": 13.053,
+  "text": "LATE!",
+  "red": true,
+  "who": "npc_red"
+ },
+ {
+  "start": 13.053,
+  "end": 14.321,
+  "text": "that's mike.",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 14.321,
+  "end": 15.021,
+  "text": "he's been late",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 15.021,
+  "end": 15.264,
+  "text": "for",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 15.264,
+  "end": 16.253,
+  "text": "3 years.",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 17.764,
+  "end": 18.34,
+  "text": "who's a good",
+  "red": false,
+  "who": "npc_pink"
+ },
+ {
+  "start": 18.34,
+  "end": 18.508,
+  "text": "boy?",
+  "red": false,
+  "who": "npc_pink"
+ },
+ {
+  "start": 18.508,
+  "end": 19.553,
+  "text": "yes you are!",
+  "red": false,
+  "who": "npc_pink"
+ },
+ {
+  "start": 19.553,
+  "end": 20.655,
+  "text": "that's lily.",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 20.655,
+  "end": 21.447,
+  "text": "her dog is",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 21.447,
+  "end": 21.571,
+  "text": "a",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 21.571,
+  "end": 22.352,
+  "text": "ROCK.",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 22.352,
+  "end": 23.384,
+  "text": "good boy!",
+  "red": false,
+  "who": "npc_pink"
+ },
+ {
+  "start": 23.754,
+  "end": 24.368,
+  "text": "it's a",
+  "red": false,
+  "who": "npc_yellow"
+ },
+ {
+  "start": 24.368,
+  "end": 24.952,
+  "text": "CAR!",
+  "red": true,
+  "who": "npc_yellow"
+ },
+ {
+  "start": 24.952,
+  "end": 25.172,
+  "text": "no!",
+  "red": false,
+  "who": "npc_white"
+ },
+ {
+  "start": 25.172,
+  "end": 25.749,
+  "text": "it's a",
+  "red": false,
+  "who": "npc_white"
+ },
+ {
+  "start": 25.749,
+  "end": 26.354,
+  "text": "CAT!",
+  "red": true,
+  "who": "npc_white"
+ },
+ {
+  "start": 26.354,
+  "end": 27.053,
+  "text": "car!",
+  "red": false,
+  "who": "npc_yellow"
+ },
+ {
+  "start": 27.053,
+  "end": 27.754,
+  "text": "cat!",
+  "red": false,
+  "who": "npc_white"
+ },
+ {
+  "start": 27.754,
+  "end": 28.741,
+  "text": "car!",
+  "red": false,
+  "who": "npc_yellow"
+ },
+ {
+  "start": 29.47,
+  "end": 30.362,
+  "text": "meow.",
+  "red": false,
+  "who": "cat"
+ },
+ {
+  "start": 30.362,
+  "end": 31.443,
+  "text": "AAAAH!",
+  "red": true,
+  "who": "npc_yellow"
+ },
+ {
+  "start": 32.959,
+  "end": 33.349,
+  "text": "anyway...",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 33.349,
+  "end": 34.67,
+  "text": "where was i?",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 35.754,
+  "end": 36.097,
+  "text": "hey!",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 36.097,
+  "end": 36.329,
+  "text": "my",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 36.329,
+  "end": 37.207,
+  "text": "HAT!",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 37.554,
+  "end": 38.279,
+  "text": "give it",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 38.279,
+  "end": 39.248,
+  "text": "BACK!",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 43.858,
+  "end": 44.864,
+  "text": "...see?",
+  "red": false,
+  "who": "npc_orange"
+ },
+ {
+  "start": 44.864,
+  "end": 45.87,
+  "text": "HE'S the crazy",
+  "red": true,
+  "who": "npc_orange"
+ },
+ {
+  "start": 45.87,
+  "end": 46.602,
+  "text": "one.",
+  "red": false,
+  "who": "npc_orange"
+ },
+ {
+  "start": 46.655,
+  "end": 47.352,
+  "text": "yep.",
+  "red": false,
+  "who": "npc_green"
+ },
+ {
+  "start": 47.352,
+  "end": 48.157,
+  "text": "mm-hm.",
+  "red": false,
+  "who": "npc_pink"
+ },
+ {
+  "start": 48.157,
+  "end": 49.132,
+  "text": "totally.",
+  "red": false,
+  "who": "npc_red"
+ },
+ {
+  "start": 50.566,
+  "end": 51.187,
+  "text": "...except",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 51.187,
+  "end": 51.961,
+  "text": "US.",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 54.553,
+  "end": 56.121,
+  "text": "...he's my friend.",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 56.846,
+  "end": 57.205,
+  "text": "follow",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 57.205,
+  "end": 60.01,
+  "text": "US for more!",
+  "red": true,
+  "who": "hero"
+ }
+]
