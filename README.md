@@ -87,3 +87,4 @@ npm run textures                              # regenerates blender/textures/
 | `plane.html` | Flight 404 |
 | `single.html` | Single in This Town |
 | `naija.html` | Nigeria: The Road to Independence |
+| `allies.html` | Side by Side: Nigeria and America vs the Iron Army (made-up action story, savanna battlefield) |

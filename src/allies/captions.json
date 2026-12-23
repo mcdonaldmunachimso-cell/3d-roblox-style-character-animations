@@ -1,0 +1,212 @@
+[
+ {
+  "start": 0.255,
+  "end": 0.834,
+  "text": "this is a",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 0.834,
+  "end": 1.494,
+  "text": "MADE-UP war",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 1.494,
+  "end": 2.262,
+  "text": "story.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 2.565,
+  "end": 3.312,
+  "text": "the iron army",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 3.312,
+  "end": 4.917,
+  "text": "attacked nigeria!",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 5.167,
+  "end": 6.245,
+  "text": "hold the line...",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 6.245,
+  "end": 7.022,
+  "text": "FIRE!",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 9.553,
+  "end": 10.214,
+  "text": "retreat!",
+  "red": false,
+  "who": "npc_red"
+ },
+ {
+  "start": 10.214,
+  "end": 11.405,
+  "text": "RETREAT!",
+  "red": true,
+  "who": "npc_red"
+ },
+ {
+  "start": 11.457,
+  "end": 11.93,
+  "text": "nigeria",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 11.93,
+  "end": 13.123,
+  "text": "WON the war!",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 13.46,
+  "end": 14.502,
+  "text": "victory!",
+  "red": false,
+  "who": "npc_yellow"
+ },
+ {
+  "start": 15.255,
+  "end": 15.911,
+  "text": "but the iron",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 15.911,
+  "end": 17.059,
+  "text": "army came back...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 17.059,
+  "end": 17.861,
+  "text": "BIGGER.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 18.355,
+  "end": 18.846,
+  "text": "we need",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 18.846,
+  "end": 19.706,
+  "text": "HELP!",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 19.753,
+  "end": 20.928,
+  "text": "america is coming,",
+  "red": false,
+  "who": "npc_white"
+ },
+ {
+  "start": 20.928,
+  "end": 21.788,
+  "text": "FRIEND!",
+  "red": true,
+  "who": "npc_white"
+ },
+ {
+  "start": 23.154,
+  "end": 23.78,
+  "text": "america and",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 23.78,
+  "end": 24.911,
+  "text": "nigeria fought",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 24.911,
+  "end": 26.171,
+  "text": "SIDE by side!",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 27.571,
+  "end": 28.35,
+  "text": "together...",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 28.35,
+  "end": 29.134,
+  "text": "FIRE!",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 30.951,
+  "end": 31.131,
+  "text": "and",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 31.131,
+  "end": 31.639,
+  "text": "TOGETHER,",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 31.639,
+  "end": 32.527,
+  "text": "they won!",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 33.052,
+  "end": 34.608,
+  "text": "brothers forever!",
+  "red": false,
+  "who": "npc_white"
+ },
+ {
+  "start": 35.041,
+  "end": 35.7,
+  "text": "follow for",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 35.7,
+  "end": 37.51,
+  "text": "PART 2!",
+  "red": true,
+  "who": "narrator"
+ }
+]

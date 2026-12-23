@@ -118,3 +118,9 @@ Part 2."
 - Flags are canvas textures (Nigeria, UK, US with 50 stars) on waving cloth planes; the hand flags stay upright by undoing the arm's rotation.
 - Bug to avoid: `group.add(mesh).position.set(...)` moves the GROUP (add returns the parent).
 - Do not replace an actor's Skin material: the face is drawn on it.
+
+## Side by Side (Nigeria + America vs the Iron Army), done
+- 37.5 s made-up war story on a savanna battlefield (no town). src/allies, tools/make_audio_allies.py.
+- Part 1: Nigeria holds the sandbag line and wins. Part 2: the Iron Army returns with a giant; America answers the radio; jets; side by side they win.
+- Ends with "Follow for Part 2!": the user may want a Part 2 (who they team up with next).
+- Rifles with muzzle flashes and tracers, explosions (opaque instanced balls), jets. Enemy is a made-up robot army, not a real country.
