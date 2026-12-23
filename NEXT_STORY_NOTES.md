@@ -124,3 +124,4 @@ Part 2."
 - Part 1: Nigeria holds the sandbag line and wins. Part 2: the Iron Army returns with a giant; America answers the radio; jets; side by side they win.
 - Ends with "Follow for Part 2!": the user may want a Part 2 (who they team up with next).
 - Rifles with muzzle flashes and tracers, explosions (opaque instanced balls), jets. Enemy is a made-up robot army, not a real country.
+- Part 2 done: "The Iron Fortress" (38.5 s), src/allies2, tools/make_audio_allies2.py. Ends with "Follow for Part 3!".

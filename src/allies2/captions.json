@@ -1,0 +1,254 @@
+[
+ {
+  "start": 0.253,
+  "end": 0.7,
+  "text": "part 2.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 0.7,
+  "end": 1.715,
+  "text": "the iron king",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 1.715,
+  "end": 1.996,
+  "text": "was",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 1.996,
+  "end": 2.82,
+  "text": "ANGRY!",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 2.952,
+  "end": 3.948,
+  "text": "destroy them...",
+  "red": false,
+  "who": "npc_red"
+ },
+ {
+  "start": 3.948,
+  "end": 4.665,
+  "text": "ALL!",
+  "red": true,
+  "who": "npc_red"
+ },
+ {
+  "start": 5.395,
+  "end": 5.82,
+  "text": "he sent",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 5.82,
+  "end": 6.417,
+  "text": "TANKS...",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 6.417,
+  "end": 6.597,
+  "text": "and",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 6.597,
+  "end": 7.471,
+  "text": "DRONES!",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 8.27,
+  "end": 8.709,
+  "text": "take",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 8.709,
+  "end": 9.533,
+  "text": "COVER!",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 10.558,
+  "end": 11.182,
+  "text": "don't worry,",
+  "red": false,
+  "who": "npc_white"
+ },
+ {
+  "start": 11.182,
+  "end": 11.505,
+  "text": "friend.",
+  "red": false,
+  "who": "npc_white"
+ },
+ {
+  "start": 11.505,
+  "end": 11.799,
+  "text": "we go",
+  "red": false,
+  "who": "npc_white"
+ },
+ {
+  "start": 11.799,
+  "end": 12.79,
+  "text": "TOGETHER!",
+  "red": true,
+  "who": "npc_white"
+ },
+ {
+  "start": 12.869,
+  "end": 14.005,
+  "text": "CHARGE!",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 15.152,
+  "end": 15.755,
+  "text": "nigeria and",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 15.755,
+  "end": 16.872,
+  "text": "america charged",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 16.872,
+  "end": 18.152,
+  "text": "SIDE by side!",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 18.152,
+  "end": 18.987,
+  "text": "air support...",
+  "red": false,
+  "who": "npc_white"
+ },
+ {
+  "start": 18.987,
+  "end": 19.688,
+  "text": "NOW!",
+  "red": true,
+  "who": "npc_white"
+ },
+ {
+  "start": 20.662,
+  "end": 21.34,
+  "text": "stop them!",
+  "red": false,
+  "who": "npc_red"
+ },
+ {
+  "start": 21.34,
+  "end": 22.386,
+  "text": "STOP them!",
+  "red": true,
+  "who": "npc_red"
+ },
+ {
+  "start": 23.171,
+  "end": 23.95,
+  "text": "together...",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 23.95,
+  "end": 24.734,
+  "text": "FIRE!",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 25.854,
+  "end": 26.907,
+  "text": "NOOOO!",
+  "red": true,
+  "who": "npc_red"
+ },
+ {
+  "start": 28.753,
+  "end": 29.526,
+  "text": "the iron army",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 29.526,
+  "end": 30.039,
+  "text": "was gone...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 30.039,
+  "end": 31.298,
+  "text": "FOREVER!",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 31.356,
+  "end": 32.03,
+  "text": "we did it,",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 32.03,
+  "end": 32.918,
+  "text": "BROTHER!",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 33.055,
+  "end": 34.01,
+  "text": "side by side...",
+  "red": false,
+  "who": "npc_white"
+ },
+ {
+  "start": 34.01,
+  "end": 35.098,
+  "text": "ALWAYS!",
+  "red": true,
+  "who": "npc_white"
+ },
+ {
+  "start": 35.249,
+  "end": 35.898,
+  "text": "follow for",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 35.898,
+  "end": 38.51,
+  "text": "PART 3!",
+  "red": true,
+  "who": "narrator"
+ }
+]

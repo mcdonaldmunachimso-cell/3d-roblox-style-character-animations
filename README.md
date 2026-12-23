@@ -88,3 +88,4 @@ npm run textures                              # regenerates blender/textures/
 | `single.html` | Single in This Town |
 | `naija.html` | Nigeria: The Road to Independence |
 | `allies.html` | Side by Side: Nigeria and America vs the Iron Army (made-up action story, savanna battlefield) |
+| `allies2.html` | Side by Side, Part 2: The Iron Fortress (tanks, drones, the charge, the fortress falls) |
