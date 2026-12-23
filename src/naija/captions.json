@@ -1,0 +1,268 @@
+[
+ {
+  "start": 0.352,
+  "end": 1.49,
+  "text": "nigeria...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 1.49,
+  "end": 2.553,
+  "text": "1914.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 2.553,
+  "end": 3.232,
+  "text": "britain joined",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 3.232,
+  "end": 4.041,
+  "text": "the north and",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 4.041,
+  "end": 4.976,
+  "text": "the south...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 4.976,
+  "end": 6.152,
+  "text": "into one colony.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 6.551,
+  "end": 7.221,
+  "text": "but nigerians",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 7.221,
+  "end": 8.018,
+  "text": "wanted to rule",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 8.018,
+  "end": 9.154,
+  "text": "themselves.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 9.154,
+  "end": 9.966,
+  "text": "nigeria must",
+  "red": false,
+  "who": "npc_green"
+ },
+ {
+  "start": 9.966,
+  "end": 10.345,
+  "text": "be",
+  "red": false,
+  "who": "npc_green"
+ },
+ {
+  "start": 10.345,
+  "end": 11.053,
+  "text": "FREE!",
+  "red": true,
+  "who": "npc_green"
+ },
+ {
+  "start": 11.053,
+  "end": 11.36,
+  "text": "no war.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 11.36,
+  "end": 12.095,
+  "text": "they won it",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 12.095,
+  "end": 12.403,
+  "text": "with",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 12.403,
+  "end": 13.299,
+  "text": "TALKS.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 13.79,
+  "end": 14.308,
+  "text": "very well.",
+  "red": false,
+  "who": "npc_red"
+ },
+ {
+  "start": 14.308,
+  "end": 15.143,
+  "text": "you shall have",
+  "red": false,
+  "who": "npc_red"
+ },
+ {
+  "start": 15.143,
+  "end": 15.945,
+  "text": "it.",
+  "red": false,
+  "who": "npc_red"
+ },
+ {
+  "start": 15.953,
+  "end": 16.834,
+  "text": "midnight.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 16.834,
+  "end": 17.937,
+  "text": "october first,",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 17.937,
+  "end": 18.753,
+  "text": "1960.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 18.753,
+  "end": 19.423,
+  "text": "down came the",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 19.423,
+  "end": 20.562,
+  "text": "british flag...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 20.758,
+  "end": 21.354,
+  "text": "...and up went",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 21.354,
+  "end": 21.512,
+  "text": "the",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 21.512,
+  "end": 22.67,
+  "text": "GREEN-WHITE-GREEN!",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 23.352,
+  "end": 24.255,
+  "text": "nigeria is",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 24.255,
+  "end": 25.208,
+  "text": "FREE!",
+  "red": true,
+  "who": "hero"
+ },
+ {
+  "start": 25.355,
+  "end": 25.965,
+  "text": "and america",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 25.965,
+  "end": 27.056,
+  "text": "came to say...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 27.056,
+  "end": 27.694,
+  "text": "welcome,",
+  "red": false,
+  "who": "npc_white"
+ },
+ {
+  "start": 27.694,
+  "end": 28.592,
+  "text": "FRIEND!",
+  "red": true,
+  "who": "npc_white"
+ },
+ {
+  "start": 28.592,
+  "end": 29.778,
+  "text": "thank you!",
+  "red": false,
+  "who": "hero"
+ },
+ {
+  "start": 29.869,
+  "end": 31.068,
+  "text": "happy independence,",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 31.068,
+  "end": 31.946,
+  "text": "NIGERIA!",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 32.342,
+  "end": 33.059,
+  "text": "follow for more",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 33.059,
+  "end": 34.51,
+  "text": "history!",
+  "red": false,
+  "who": "narrator"
+ }
+]

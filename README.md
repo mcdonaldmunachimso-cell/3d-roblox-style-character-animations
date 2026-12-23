@@ -86,3 +86,4 @@ npm run textures                              # regenerates blender/textures/
 | `fall.html` | The Angel Who Fell |
 | `plane.html` | Flight 404 |
 | `single.html` | Single in This Town |
+| `naija.html` | Nigeria: The Road to Independence |

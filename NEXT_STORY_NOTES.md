@@ -111,3 +111,10 @@ Part 2."
 - Night town plus a block party in the street (dance floor at z -50), my bedroom set at y 300 (desk faces the window at x -8; I sit at (-3.8, 1.32, 0) facing -x).
 - Narrator = me (af_sky +2). Kokoro says "house" as /haʊs/ (checked with the phonemizer).
 - Bedroom cameras must sit at about x -7.7, y 6.4, z 1.2–2.2 looking down at y about 4.4, or the desk hides my face.
+
+## Nigeria: The Road to Independence (34.5 s, true history), made
+- Files: src/naija/main.js, src/naija/story.js, naija.html, tools/make_audio_naija.py
+- The user asked for "America versus Nigeria" as history: they never fought. Nigeria became independent from Britain, through talks, on 1 Oct 1960. America appears as a friend welcoming the new nation.
+- Flags are canvas textures (Nigeria, UK, US with 50 stars) on waving cloth planes; the hand flags stay upright by undoing the arm's rotation.
+- Bug to avoid: `group.add(mesh).position.set(...)` moves the GROUP (add returns the parent).
+- Do not replace an actor's Skin material: the face is drawn on it.
