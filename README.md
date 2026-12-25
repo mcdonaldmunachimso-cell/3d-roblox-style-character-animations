@@ -91,3 +91,4 @@ npm run textures                              # regenerates blender/textures/
 | `allies2.html` | Side by Side, Part 2: The Iron Fortress (tanks, drones, the charge, the fortress falls) |
 | `horror.html` | The Night Janitor… Picked the Wrong Kid (cartoon horror, ink outlines, original cast) |
 | `pizza.html` | The Pizza Man… Picked the Wrong House (horror episode 2: same cast, a house at night) |
+| `pizza2.html` | The Pizza Man Came Back (Part 2: power cut, emergency call, police car, the cake) |

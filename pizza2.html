@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Pizza Man Part 2</title>
+<style>
+html,body{margin:0;background:#05070f;height:100%}
+body{display:grid;place-items:center;overflow:hidden}
+#frame{position:relative;width:1080px;height:1920px;overflow:hidden;background:#0b1433;transform-origin:center}
+#frame canvas{display:block;width:1080px;height:1920px}
+#cap{position:absolute;left:0;right:0;top:63%;text-align:center;font:800 132px/1 Cap,Montserrat,system-ui,sans-serif;color:#fff;
+  -webkit-text-stroke:16px #000;paint-order:stroke fill;letter-spacing:-1px;text-shadow:0 10px 0 rgba(0,0,0,.35);white-space:nowrap}
+#cap.red{color:#ff3b3b}
+#cap.say{color:#ffe45c}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+#hud{position:fixed;left:12px;bottom:12px;font:14px system-ui;color:#9ab;display:none}
+</style>
+</head>
+<body>
+<div id="frame"><div id="cap"></div><div id="flash"></div></div>
+<div id="hud"></div>
+<script type="module" src="/src/pizza2/main.js"></script>
+</body>
+</html>
