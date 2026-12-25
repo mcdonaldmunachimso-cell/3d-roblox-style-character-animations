@@ -1,190 +1,358 @@
 [
  {
-  "start": 0.264,
-  "end": 1.203,
-  "text": "the night janitor",
+  "start": 0.254,
+  "end": 0.735,
+  "text": "they say a",
   "red": false,
   "who": "narrator"
  },
  {
-  "start": 1.203,
-  "end": 1.397,
-  "text": "had",
+  "start": 0.735,
+  "end": 1.395,
+  "text": "janitor still",
   "red": false,
   "who": "narrator"
  },
  {
-  "start": 1.397,
-  "end": 2.345,
-  "text": "ONE rule...",
-  "red": true,
-  "who": "narrator"
- },
- {
-  "start": 2.953,
-  "end": 3.392,
-  "text": "no mess...",
+  "start": 1.395,
+  "end": 2.146,
+  "text": "works at this",
   "red": false,
   "who": "narrator"
  },
  {
-  "start": 3.392,
-  "end": 3.942,
-  "text": "after",
+  "start": 2.146,
+  "end": 2.909,
+  "text": "school...",
   "red": false,
   "who": "narrator"
  },
  {
-  "start": 3.942,
-  "end": 5.005,
+  "start": 3.403,
+  "end": 4.108,
+  "text": "he only comes",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 4.108,
+  "end": 4.497,
+  "text": "out at",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 4.497,
+  "end": 5.554,
   "text": "MIDNIGHT.",
   "red": true,
   "who": "narrator"
  },
  {
-  "start": 5.153,
-  "end": 5.745,
-  "text": "but ozzie was",
+  "start": 6.173,
+  "end": 6.729,
+  "text": "and he has",
   "red": false,
   "who": "narrator"
  },
  {
-  "start": 5.745,
-  "end": 6.93,
-  "text": "still at school.",
+  "start": 6.729,
+  "end": 7.355,
+  "text": "one rule.",
   "red": false,
   "who": "narrator"
  },
  {
-  "start": 7.855,
-  "end": 8.175,
-  "text": "you...",
+  "start": 7.355,
+  "end": 7.757,
+  "text": "no mess...",
   "red": false,
-  "who": "janitor"
+  "who": "narrator"
  },
  {
-  "start": 8.175,
-  "end": 8.603,
-  "text": "made...",
+  "start": 7.757,
+  "end": 8.158,
+  "text": "after",
   "red": false,
-  "who": "janitor"
+  "who": "narrator"
  },
  {
-  "start": 8.603,
-  "end": 8.861,
-  "text": "a",
-  "red": false,
-  "who": "janitor"
- },
- {
-  "start": 8.861,
-  "end": 9.853,
-  "text": "MESS.",
+  "start": 8.158,
+  "end": 9.154,
+  "text": "MIDNIGHT.",
   "red": true,
-  "who": "janitor"
+  "who": "narrator"
  },
  {
-  "start": 10.355,
-  "end": 10.779,
+  "start": 9.154,
+  "end": 9.871,
+  "text": "but tonight,",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 9.871,
+  "end": 10.567,
+  "text": "ozzie stayed",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 10.567,
+  "end": 11.389,
+  "text": "late.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 12.852,
+  "end": 13.085,
   "text": "ozzie!",
   "red": false,
   "who": "pip"
  },
  {
-  "start": 10.779,
-  "end": 11.542,
-  "text": "RUN!",
+  "start": 13.085,
+  "end": 13.722,
+  "text": "it's midnight!",
+  "red": false,
+  "who": "pip"
+ },
+ {
+  "start": 13.722,
+  "end": 14.452,
+  "text": "we have to",
+  "red": false,
+  "who": "pip"
+ },
+ {
+  "start": 14.452,
+  "end": 14.954,
+  "text": "GO!",
   "red": true,
   "who": "pip"
  },
  {
-  "start": 12.553,
-  "end": 12.884,
+  "start": 14.954,
+  "end": 15.196,
+  "text": "relax.",
+  "red": false,
+  "who": "ozzie"
+ },
+ {
+  "start": 15.196,
+  "end": 16.683,
+  "text": "five more chips.",
+  "red": false,
+  "who": "ozzie"
+ },
+ {
+  "start": 18.151,
+  "end": 19.051,
+  "text": "too late...",
+  "red": false,
+  "who": "pip"
+ },
+ {
+  "start": 19.051,
+  "end": 19.819,
+  "text": "HIDE!",
+  "red": true,
+  "who": "pip"
+ },
+ {
+  "start": 21.971,
+  "end": 22.342,
+  "text": "who...",
+  "red": false,
+  "who": "janitor"
+ },
+ {
+  "start": 22.342,
+  "end": 22.805,
+  "text": "made...",
+  "red": false,
+  "who": "janitor"
+ },
+ {
+  "start": 22.805,
+  "end": 23.407,
+  "text": "this...",
+  "red": false,
+  "who": "janitor"
+ },
+ {
+  "start": 23.407,
+  "end": 24.451,
+  "text": "MESS?",
+  "red": true,
+  "who": "janitor"
+ },
+ {
+  "start": 24.752,
+  "end": 25.488,
+  "text": "ozzie...",
+  "red": false,
+  "who": "pip"
+ },
+ {
+  "start": 25.488,
+  "end": 26.238,
+  "text": "RUN...",
+  "red": true,
+  "who": "pip"
+ },
+ {
+  "start": 26.753,
+  "end": 27.152,
   "text": "a mess?",
   "red": false,
   "who": "ozzie"
  },
  {
-  "start": 12.884,
-  "end": 13.475,
+  "start": 27.152,
+  "end": 27.551,
   "text": "you mean...",
   "red": false,
   "who": "ozzie"
  },
  {
-  "start": 13.475,
-  "end": 14.418,
+  "start": 27.551,
+  "end": 28.403,
   "text": "THIS?",
   "red": true,
   "who": "ozzie"
  },
  {
-  "start": 17.056,
-  "end": 18.384,
+  "start": 31.766,
+  "end": 33.154,
   "text": "NOOOO!",
   "red": true,
   "who": "janitor"
  },
  {
-  "start": 20.558,
-  "end": 20.798,
+  "start": 33.154,
+  "end": 33.869,
+  "text": "must...",
+  "red": false,
+  "who": "janitor"
+ },
+ {
+  "start": 33.869,
+  "end": 35.051,
+  "text": "CLEAN!",
+  "red": true,
+  "who": "janitor"
+ },
+ {
+  "start": 35.153,
+  "end": 35.415,
+  "text": "oops.",
+  "red": false,
+  "who": "ozzie"
+ },
+ {
+  "start": 35.415,
+  "end": 36.658,
+  "text": "missed a spot.",
+  "red": false,
+  "who": "ozzie"
+ },
+ {
+  "start": 39.556,
+  "end": 39.853,
   "text": "my",
   "red": false,
   "who": "janitor"
  },
  {
-  "start": 20.798,
-  "end": 21.984,
-  "text": "FLOOR!",
+  "start": 39.853,
+  "end": 40.553,
+  "text": "FLOOOOR!",
   "red": true,
   "who": "janitor"
  },
  {
-  "start": 22.562,
-  "end": 23.089,
+  "start": 40.553,
+  "end": 41.078,
   "text": "did you just",
   "red": false,
   "who": "pip"
  },
  {
-  "start": 23.089,
-  "end": 23.393,
+  "start": 41.078,
+  "end": 41.386,
   "text": "beat him...",
   "red": false,
   "who": "pip"
  },
  {
-  "start": 23.393,
-  "end": 23.561,
+  "start": 41.386,
+  "end": 41.913,
   "text": "with",
   "red": false,
   "who": "pip"
  },
  {
-  "start": 23.561,
-  "end": 24.556,
+  "start": 41.913,
+  "end": 42.749,
   "text": "CHIPS?",
   "red": true,
   "who": "pip"
  },
  {
-  "start": 25.254,
-  "end": 26.777,
+  "start": 43.778,
+  "end": 45.055,
   "text": "he started it.",
   "red": false,
   "who": "ozzie"
  },
  {
-  "start": 26.8,
-  "end": 27.465,
+  "start": 45.154,
+  "end": 46.258,
+  "text": "want a chip?",
+  "red": false,
+  "who": "ozzie"
+ },
+ {
+  "start": 46.651,
+  "end": 47.615,
+  "text": "...yes.",
+  "red": false,
+  "who": "pip"
+ },
+ {
+  "start": 48.355,
+  "end": 49.151,
   "text": "he picked the",
   "red": false,
   "who": "narrator"
  },
  {
-  "start": 27.465,
-  "end": 29.51,
-  "text": "WRONG kid.",
+  "start": 49.151,
+  "end": 50.158,
+  "text": "WRONG kid...",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 50.768,
+  "end": 51.308,
+  "text": "...but he'll",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 51.308,
+  "end": 51.513,
+  "text": "be",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 51.513,
+  "end": 54.01,
+  "text": "BACK.",
   "red": true,
   "who": "narrator"
  }

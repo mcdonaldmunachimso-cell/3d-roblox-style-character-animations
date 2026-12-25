@@ -126,7 +126,7 @@ Part 2."
 - Rifles with muzzle flashes and tracers, explosions (opaque instanced balls), jets. Enemy is a made-up robot army, not a real country.
 - Part 2 done: "The Iron Fortress" (38.5 s), src/allies2, tools/make_audio_allies2.py. Ends with "Follow for Part 3!".
 
-## Horror channel, episode 1: The Night Janitor (done)
+## Horror channel, episode 1: The Night Janitor (done; v2 is 54 s with new voices, creepy ambience, bigger locker)
 - Cartoon horror style: src/horror (own toon renderer with ink outlines from a normal+depth pass). tools/make_audio_horror.py.
 - Original cast: Ozzie (calm kid, curly hair, glasses, orange vest), Pip (purple bob, yellow raincoat), the Night Janitor (tall, light-bulb head, mop).
 - The user wants more episodes in this style; never copy other creators characters.

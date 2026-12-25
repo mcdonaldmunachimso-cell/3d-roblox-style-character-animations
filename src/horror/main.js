@@ -8,7 +8,7 @@ import talk from './talk.json';
 import { DURATION, SHOTS, direct, mood } from './story.js';
 import { mouthOpen } from '../common/faces.js';
 
-const W = 1080, H = 1920, SS = 1.5;                       // render inside at 1.5x, ink and downsample to 1080x1920
+const W = 1080, H = 1920, SS = 2.0;                       // render inside at 1.5x, ink and downsample to 1080x1920
 const frame = document.getElementById('frame');
 const cap = document.getElementById('cap');
 const flash = document.getElementById('flash');
@@ -32,7 +32,7 @@ rtNormal.depthTexture.format = THREE.DepthFormat;
 const normalMat = new THREE.MeshNormalMaterial();
 const post = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial({
   uniforms: { tColor: { value: rtColor.texture }, tNormal: { value: rtNormal.texture }, tDepth: { value: rtNormal.depthTexture },
-    texel: { value: new THREE.Vector2(1 / IW, 1 / IH) }, near: { value: 0.1 }, far: { value: 120 }, seed: { value: 0 }, dark: { value: 0 }, ink: { value: 2.4 } },
+    texel: { value: new THREE.Vector2(1 / IW, 1 / IH) }, near: { value: 0.1 }, far: { value: 120 }, seed: { value: 0 }, dark: { value: 0 }, ink: { value: 3.0 } },
   vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0., 1.); }',
   fragmentShader: `
     uniform sampler2D tColor, tNormal, tDepth; uniform vec2 texel; uniform float near, far, seed, dark, ink; varying vec2 vUv;
@@ -122,16 +122,16 @@ const HALL = { x: 3, y: 6.4, z0: 12, z1: -34 };
     const mats = side < 0 ? [front, lockSide, lockSide, lockSide, lockSide, lockSide] : [lockSide, front, lockSide, lockSide, lockSide, lockSide];
     const m = new THREE.Mesh(new THREE.BoxGeometry(d, h, w), mats); m.position.set(side * (HALL.x - d / 2), h / 2, z); scene.add(m); return m; };
   for (let z = 3; z > -16; z -= 0.66) locker(-1, z);
-  for (let z = -2.2; z > -16; z -= 0.66) locker(1, z);
+  for (let z = -2.15; z > -16; z -= 0.66) locker(1, z);
   for (let z = 7.6; z > 3.4; z -= 0.66) locker(1, z);
   for (let z = 7.6; z > 3.4; z -= 0.66) locker(-1, z);
   // Pip's big locker (right wall, z = -1) with a door on a hinge
-  { const g = new THREE.Group(); g.position.set(HALL.x - 0.45, 0, -1.0); scene.add(g); fx.pipLocker = g;
+  { const g = new THREE.Group(); g.position.set(HALL.x - 0.5, 0, -1.0); scene.add(g); fx.pipLocker = g;
     const dark = toon(0x18221f), side = toon(0x416c73);
-    g.add(box(0.9, 2.7, 0.06, side, 0, 1.35, -0.5), box(0.9, 2.7, 0.06, side, 0, 1.35, 0.5), box(0.9, 0.06, 1.06, side, 0, 2.7, 0), box(0.06, 2.7, 1.0, dark, 0.42, 1.35, 0));
-    const hinge = new THREE.Group(); hinge.position.set(-0.45, 0, -0.5); g.add(hinge); fx.pipDoor = hinge;
+    g.add(box(1.0, 2.9, 0.06, side, 0, 1.45, -0.78), box(1.0, 2.9, 0.06, side, 0, 1.45, 0.78), box(1.0, 0.06, 1.62, side, 0, 2.9, 0), box(0.06, 2.9, 1.56, dark, 0.47, 1.45, 0));
+    const hinge = new THREE.Group(); hinge.position.set(-0.5, 0, 0.78); g.add(hinge); fx.pipDoor = hinge;
     const bigT = ventT('#4f8088'); const df = toon(0xffffff, { map: bigT });
-    const door = new THREE.Mesh(new THREE.BoxGeometry(0.05, 2.66, 1.0), [side, df, side, side, side, side]); door.position.set(0, 1.35, 0.5); hinge.add(door); }
+    const door = new THREE.Mesh(new THREE.BoxGeometry(0.05, 2.86, 1.54), [side, df, side, side, side, side]); door.position.set(0, 1.45, -0.77); hinge.add(door); }
   // the sign and the clock (right wall, in the gap)
   const signT = canvasTex(512, 384, (g, w, h) => { g.fillStyle = '#f2d34a'; g.fillRect(0, 0, w, h); g.strokeStyle = '#1a1a1a'; g.lineWidth = 14; g.strokeRect(10, 10, w - 20, h - 20);
     g.fillStyle = '#b3121a'; g.font = '900 86px sans-serif'; g.textAlign = 'center'; g.fillText('NO MESS', w / 2, 140); g.fillStyle = '#1a1a1a'; g.font = '900 58px sans-serif'; g.fillText('AFTER', w / 2, 220); g.fillText('MIDNIGHT', w / 2, 290);
@@ -264,6 +264,8 @@ const openMouth = (g, x, y, w, h, tongue = true) => { g.fillStyle = '#3a1010'; g
     talk: (g) => { base(g); bigEyes(g); scaredBrows(g); openMouth(g, gx, gy + 92, 26, 20); },
     shock: (g) => { base(g); bigEyes(g, 0.2); scaredBrows(g); openMouth(g, gx, gy + 96, 20, 26, false); },
     shocktalk: (g) => { base(g); bigEyes(g, 0.2); scaredBrows(g); openMouth(g, gx, gy + 96, 28, 30); },
+    happy: (g) => { base(g); for (const s of [-1, 1]) curve(g, [gx + s * 64 - 34, gy + 4], [gx + s * 64, gy - 30], [gx + s * 64 + 34, gy + 4], 10); curve(g, [gx - 40, gy + 80], [gx, gy + 118], [gx + 40, gy + 80], 8); },
+    happytalk: (g) => { base(g); for (const s of [-1, 1]) curve(g, [gx + s * 64 - 34, gy + 4], [gx + s * 64, gy - 30], [gx + s * 64 + 34, gy + 4], 10); openMouth(g, gx, gy + 92, 30, 22); },
   });
   r.headMat = headMat; headMat.map = r.faces.base;
   fx.pip = r;
