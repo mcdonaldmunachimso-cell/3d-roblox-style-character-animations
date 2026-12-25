@@ -1,0 +1,191 @@
+[
+ {
+  "start": 0.264,
+  "end": 1.203,
+  "text": "the night janitor",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 1.203,
+  "end": 1.397,
+  "text": "had",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 1.397,
+  "end": 2.345,
+  "text": "ONE rule...",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 2.953,
+  "end": 3.392,
+  "text": "no mess...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 3.392,
+  "end": 3.942,
+  "text": "after",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 3.942,
+  "end": 5.005,
+  "text": "MIDNIGHT.",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 5.153,
+  "end": 5.745,
+  "text": "but ozzie was",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 5.745,
+  "end": 6.93,
+  "text": "still at school.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 7.855,
+  "end": 8.175,
+  "text": "you...",
+  "red": false,
+  "who": "janitor"
+ },
+ {
+  "start": 8.175,
+  "end": 8.603,
+  "text": "made...",
+  "red": false,
+  "who": "janitor"
+ },
+ {
+  "start": 8.603,
+  "end": 8.861,
+  "text": "a",
+  "red": false,
+  "who": "janitor"
+ },
+ {
+  "start": 8.861,
+  "end": 9.853,
+  "text": "MESS.",
+  "red": true,
+  "who": "janitor"
+ },
+ {
+  "start": 10.355,
+  "end": 10.779,
+  "text": "ozzie!",
+  "red": false,
+  "who": "pip"
+ },
+ {
+  "start": 10.779,
+  "end": 11.542,
+  "text": "RUN!",
+  "red": true,
+  "who": "pip"
+ },
+ {
+  "start": 12.553,
+  "end": 12.884,
+  "text": "a mess?",
+  "red": false,
+  "who": "ozzie"
+ },
+ {
+  "start": 12.884,
+  "end": 13.475,
+  "text": "you mean...",
+  "red": false,
+  "who": "ozzie"
+ },
+ {
+  "start": 13.475,
+  "end": 14.418,
+  "text": "THIS?",
+  "red": true,
+  "who": "ozzie"
+ },
+ {
+  "start": 17.056,
+  "end": 18.384,
+  "text": "NOOOO!",
+  "red": true,
+  "who": "janitor"
+ },
+ {
+  "start": 20.558,
+  "end": 20.798,
+  "text": "my",
+  "red": false,
+  "who": "janitor"
+ },
+ {
+  "start": 20.798,
+  "end": 21.984,
+  "text": "FLOOR!",
+  "red": true,
+  "who": "janitor"
+ },
+ {
+  "start": 22.562,
+  "end": 23.089,
+  "text": "did you just",
+  "red": false,
+  "who": "pip"
+ },
+ {
+  "start": 23.089,
+  "end": 23.393,
+  "text": "beat him...",
+  "red": false,
+  "who": "pip"
+ },
+ {
+  "start": 23.393,
+  "end": 23.561,
+  "text": "with",
+  "red": false,
+  "who": "pip"
+ },
+ {
+  "start": 23.561,
+  "end": 24.556,
+  "text": "CHIPS?",
+  "red": true,
+  "who": "pip"
+ },
+ {
+  "start": 25.254,
+  "end": 26.777,
+  "text": "he started it.",
+  "red": false,
+  "who": "ozzie"
+ },
+ {
+  "start": 26.8,
+  "end": 27.465,
+  "text": "he picked the",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 27.465,
+  "end": 29.51,
+  "text": "WRONG kid.",
+  "red": true,
+  "who": "narrator"
+ }
+]

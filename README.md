@@ -89,3 +89,4 @@ npm run textures                              # regenerates blender/textures/
 | `naija.html` | Nigeria: The Road to Independence |
 | `allies.html` | Side by Side: Nigeria and America vs the Iron Army (made-up action story, savanna battlefield) |
 | `allies2.html` | Side by Side, Part 2: The Iron Fortress (tanks, drones, the charge, the fortress falls) |
+| `horror.html` | The Night Janitor… Picked the Wrong Kid (cartoon horror, ink outlines, original cast) |
