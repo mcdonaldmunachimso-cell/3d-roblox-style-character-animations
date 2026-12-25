@@ -130,3 +130,9 @@ Part 2."
 - Cartoon horror style: src/horror (own toon renderer with ink outlines from a normal+depth pass). tools/make_audio_horror.py.
 - Original cast: Ozzie (calm kid, curly hair, glasses, orange vest), Pip (purple bob, yellow raincoat), the Night Janitor (tall, light-bulb head, mop).
 - The user wants more episodes in this style; never copy other creators characters.
+
+## Horror channel, episode 2: The Pizza Man (done, 56 s)
+- src/pizza (copy of the horror renderer with a house set: living room, front door with peephole on a hinge, window, porch, lawn). tools/make_audio_pizza.py.
+- Kids are scaled 0.68 so they fit the house (door 2.35 high). The Pizza Man is ~3.1 tall: he bends with legs splayed (pm(..., { splay })) to reach the window and the door.
+- aimHead(a, x, z) places a character so its head lands at x, z (used for the peephole, window and lean-in).
+- Ending hook: he wakes up on the lawn with red eyes. Part 2 idea: he comes back with "dessert".

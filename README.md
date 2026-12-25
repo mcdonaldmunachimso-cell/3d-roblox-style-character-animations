@@ -90,3 +90,4 @@ npm run textures                              # regenerates blender/textures/
 | `allies.html` | Side by Side: Nigeria and America vs the Iron Army (made-up action story, savanna battlefield) |
 | `allies2.html` | Side by Side, Part 2: The Iron Fortress (tanks, drones, the charge, the fortress falls) |
 | `horror.html` | The Night Janitor… Picked the Wrong Kid (cartoon horror, ink outlines, original cast) |
+| `pizza.html` | The Pizza Man… Picked the Wrong House (horror episode 2: same cast, a house at night) |

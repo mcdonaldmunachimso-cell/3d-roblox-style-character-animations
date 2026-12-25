@@ -1,0 +1,429 @@
+[
+ {
+  "start": 0.254,
+  "end": 0.849,
+  "text": "mom and dad",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 0.849,
+  "end": 1.46,
+  "text": "went out on",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 1.46,
+  "end": 1.555,
+  "text": "a",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 1.555,
+  "end": 2.809,
+  "text": "DATE tonight...",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 3.753,
+  "end": 4.467,
+  "text": "they left one",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 4.467,
+  "end": 4.708,
+  "text": "rule...",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 4.708,
+  "end": 5.484,
+  "text": "DON'T open",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 5.484,
+  "end": 6.469,
+  "text": "the door.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 6.783,
+  "end": 7.598,
+  "text": "pip watched",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 7.598,
+  "end": 7.768,
+  "text": "tv.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 7.768,
+  "end": 8.812,
+  "text": "ozzie played",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 8.812,
+  "end": 9.655,
+  "text": "games.",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 10.554,
+  "end": 10.787,
+  "text": "who's",
+  "red": false,
+  "who": "pip"
+ },
+ {
+  "start": 10.787,
+  "end": 11.591,
+  "text": "THAT?",
+  "red": true,
+  "who": "pip"
+ },
+ {
+  "start": 12.253,
+  "end": 12.792,
+  "text": "pizza",
+  "red": false,
+  "who": "pizza"
+ },
+ {
+  "start": 12.792,
+  "end": 14.032,
+  "text": "DELIVERY...",
+  "red": true,
+  "who": "pizza"
+ },
+ {
+  "start": 14.953,
+  "end": 15.575,
+  "text": "we didn't order",
+  "red": false,
+  "who": "pip"
+ },
+ {
+  "start": 15.575,
+  "end": 16.373,
+  "text": "PIZZA.",
+  "red": true,
+  "who": "pip"
+ },
+ {
+  "start": 17.556,
+  "end": 18.184,
+  "text": "it's free...",
+  "red": false,
+  "who": "pizza"
+ },
+ {
+  "start": 18.184,
+  "end": 18.95,
+  "text": "just open...",
+  "red": false,
+  "who": "pizza"
+ },
+ {
+  "start": 18.95,
+  "end": 19.469,
+  "text": "the",
+  "red": false,
+  "who": "pizza"
+ },
+ {
+  "start": 19.469,
+  "end": 20.362,
+  "text": "DOOR.",
+  "red": true,
+  "who": "pizza"
+ },
+ {
+  "start": 20.451,
+  "end": 20.682,
+  "text": "ozzie...",
+  "red": false,
+  "who": "pip"
+ },
+ {
+  "start": 20.682,
+  "end": 21.253,
+  "text": "there's a",
+  "red": false,
+  "who": "pip"
+ },
+ {
+  "start": 21.253,
+  "end": 22.09,
+  "text": "MAN outside!",
+  "red": true,
+  "who": "pip"
+ },
+ {
+  "start": 22.09,
+  "end": 22.547,
+  "text": "tell him we",
+  "red": false,
+  "who": "ozzie"
+ },
+ {
+  "start": 22.547,
+  "end": 23.632,
+  "text": "don't want any.",
+  "red": false,
+  "who": "ozzie"
+ },
+ {
+  "start": 23.852,
+  "end": 24.706,
+  "text": "AAAAH!",
+  "red": true,
+  "who": "pip"
+ },
+ {
+  "start": 24.957,
+  "end": 25.365,
+  "text": "open...",
+  "red": false,
+  "who": "pizza"
+ },
+ {
+  "start": 25.365,
+  "end": 25.754,
+  "text": "the...",
+  "red": false,
+  "who": "pizza"
+ },
+ {
+  "start": 25.754,
+  "end": 26.582,
+  "text": "DOOR!",
+  "red": true,
+  "who": "pizza"
+ },
+ {
+  "start": 27.954,
+  "end": 28.218,
+  "text": "ozzie,",
+  "red": false,
+  "who": "pip"
+ },
+ {
+  "start": 28.218,
+  "end": 29.507,
+  "text": "DO something!",
+  "red": true,
+  "who": "pip"
+ },
+ {
+  "start": 29.756,
+  "end": 29.941,
+  "text": "ugh.",
+  "red": false,
+  "who": "ozzie"
+ },
+ {
+  "start": 29.941,
+  "end": 30.572,
+  "text": "i was about",
+  "red": false,
+  "who": "ozzie"
+ },
+ {
+  "start": 30.572,
+  "end": 30.712,
+  "text": "to",
+  "red": false,
+  "who": "ozzie"
+ },
+ {
+  "start": 30.712,
+  "end": 31.364,
+  "text": "WIN.",
+  "red": true,
+  "who": "ozzie"
+ },
+ {
+  "start": 32.252,
+  "end": 32.74,
+  "text": "what are you",
+  "red": false,
+  "who": "pip"
+ },
+ {
+  "start": 32.74,
+  "end": 33.426,
+  "text": "DOING?!",
+  "red": true,
+  "who": "pip"
+ },
+ {
+  "start": 33.767,
+  "end": 34.277,
+  "text": "getting the",
+  "red": false,
+  "who": "ozzie"
+ },
+ {
+  "start": 34.277,
+  "end": 34.999,
+  "text": "door.",
+  "red": false,
+  "who": "ozzie"
+ },
+ {
+  "start": 36.374,
+  "end": 36.849,
+  "text": "hello...",
+  "red": false,
+  "who": "pizza"
+ },
+ {
+  "start": 36.849,
+  "end": 37.468,
+  "text": "little",
+  "red": false,
+  "who": "pizza"
+ },
+ {
+  "start": 37.468,
+  "end": 38.389,
+  "text": "BOY...",
+  "red": true,
+  "who": "pizza"
+ },
+ {
+  "start": 38.45,
+  "end": 39.400000000000006,
+  "text": "BONK!",
+  "red": true,
+  "who": "sfx"
+ },
+ {
+  "start": 39.555,
+  "end": 39.983,
+  "text": "ooooh...",
+  "red": false,
+  "who": "pizza"
+ },
+ {
+  "start": 39.983,
+  "end": 40.628,
+  "text": "pretty",
+  "red": false,
+  "who": "pizza"
+ },
+ {
+  "start": 40.628,
+  "end": 41.573,
+  "text": "STARS...",
+  "red": true,
+  "who": "pizza"
+ },
+ {
+  "start": 42.768,
+  "end": 43.556,
+  "text": "thanks for the",
+  "red": false,
+  "who": "ozzie"
+ },
+ {
+  "start": 43.556,
+  "end": 44.252,
+  "text": "PIZZA.",
+  "red": true,
+  "who": "ozzie"
+ },
+ {
+  "start": 45.755,
+  "end": 46.973,
+  "text": "want a slice?",
+  "red": false,
+  "who": "ozzie"
+ },
+ {
+  "start": 47.151,
+  "end": 47.493,
+  "text": "...is it",
+  "red": false,
+  "who": "pip"
+ },
+ {
+  "start": 47.493,
+  "end": 48.474,
+  "text": "PEPPERONI?",
+  "red": true,
+  "who": "pip"
+ },
+ {
+  "start": 49.453,
+  "end": 49.679,
+  "text": "best.",
+  "red": false,
+  "who": "pip"
+ },
+ {
+  "start": 49.679,
+  "end": 50.445,
+  "text": "brother.",
+  "red": false,
+  "who": "pip"
+ },
+ {
+  "start": 50.445,
+  "end": 51.158,
+  "text": "EVER.",
+  "red": true,
+  "who": "pip"
+ },
+ {
+  "start": 51.253,
+  "end": 51.975,
+  "text": "he picked the",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 51.975,
+  "end": 53.073,
+  "text": "WRONG house...",
+  "red": true,
+  "who": "narrator"
+ },
+ {
+  "start": 53.554,
+  "end": 53.949,
+  "text": "...but he's",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 53.949,
+  "end": 54.278,
+  "text": "still",
+  "red": false,
+  "who": "narrator"
+ },
+ {
+  "start": 54.278,
+  "end": 56.01,
+  "text": "OUT there.",
+  "red": true,
+  "who": "narrator"
+ }
+]
